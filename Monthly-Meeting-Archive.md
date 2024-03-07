@@ -2,13 +2,17 @@
 
 ## February
 
+I-24 MOTION project, as well as other data projects the department has going on.
+
+**Blaine Leonard**, UDOT Transportation Technology Engineer
+
 # 2023
 
 ## December
 
 Downloading and Processing Census ACS & LEHD Data via RStudio
 
-Pukar Bhandari, Metro Analytics
+**Pukar Bhandari**, Metro Analytics
 
 [presentation recording](https://drive.google.com/file/d/1faQkyRTFoWe-ZlOjDlOjczKu_0-fkjxX/view?usp=sharing)
 
@@ -32,7 +36,7 @@ Harnessing ArcGIS Pro, Python Notebooks, & GitHub to Wrangle Land Use Model Inpu
 
 Custom API integration into ArcGIS Experience Builder
 
-Derek Lowe & Morgan Stanley, Avenue Consultants
+**Derek Lowe** & **Morgan Stanley**, Avenue Consultants
 
 [presentation recording](https://drive.google.com/file/d/1J0zKXHsFSFLNNaGf387h5Or22zOeDv25/view?usp=sharing)
 
@@ -40,7 +44,7 @@ Derek Lowe & Morgan Stanley, Avenue Consultants
 
 I-15 SB Express Lanes Sympathy Slowing
 
-Katherine Colburn, UDOT Traffic Management Division
+**Katherine Colburn**, UDOT Traffic Management Division
 
 [presentation link](https://docs.google.com/presentation/d/1WgQkuVyXREaLD4WrSTLi8XYJF3Sbqm0dnvchWncM5bQ)
 
@@ -56,7 +60,7 @@ Roadside Infrastructure Performance for Connected Vehicle Applications
 
 Demo - Jupyter Notebook with UDOT Continuous Count Station Data
 
-Bill Hereth, WFRC Analytics Group
+**Bill Hereth**, WFRC Analytics Group
 
 [repo link](https://github.com/WFRCAnalytics/Demo-Jupyter-Notebook-with-CCS-Data)
 
@@ -64,6 +68,6 @@ Bill Hereth, WFRC Analytics Group
 
 Updating Bus Speed Ratios in R
 
-Chris Day, WFRC Analytics Group
+**Chris Day**, WFRC Analytics Group
 
 [presentation link](https://docs.google.com/presentation/d/1mocHtqyNG4kGd3ZrR5YCcewOHz5B8Edq3KzlObmTTUM)

@@ -1,1 +1,1 @@
-<a href="https://udest.org" target="_blank"><img src="https://udest.org/wp-content/uploads/2023/01/uDestLogo.png" width="25%" height="auto"></a>
+<a href="https://udest.org"><img src="https://udest.org/wp-content/uploads/2023/01/uDestLogo.png" width="25%" height="auto"></a>

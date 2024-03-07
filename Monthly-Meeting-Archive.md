@@ -2,7 +2,7 @@
 
 ## February
 
-VSL, Circles and I-24 Motion
+VSL, Circles, and I-24 Motion
 
 * VSL: Lane-Specific Congestion and Speed Management
 * CIRCLES: On-road Mixed Traffic Study

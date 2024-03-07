@@ -53,11 +53,13 @@ Traffic on Utah Highways (Historic AADT)
 
 ### 3rd Party Data
 
-[StreetLight](https://insight.streetlightdata.com/)
+* [StreetLight](https://insight.streetlightdata.com/)
 Consultant access available as needed: contact Natalia Brown, UDOT
-Storing data
-Google BigQuery
-SQL Databases
+
+## Storing data
+
+* Google BigQuery
+* SQL Databases
 
 
 

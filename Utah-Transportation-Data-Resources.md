@@ -70,6 +70,8 @@ Consultant access available as needed: contact Natalia Brown, UDOT
 
 ### Sketch tools
 
+* [Residential Capacity Tool](https://github.com/WFRCAnalytics/Residential-Capacity)
+
 ### Land use models
 
 * REMM

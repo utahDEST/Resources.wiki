@@ -88,7 +88,7 @@ Consultant access available as needed: contact Natalia Brown, UDOT
 
 ## Foundational tools
 
-* GitHub
+* GitHub: [GitHub for Planners Webcast](https://www.youtube.com/watch?v=gVa4d728T0k)
 * Jupyter Notebook
 
 ## General data analysis tools

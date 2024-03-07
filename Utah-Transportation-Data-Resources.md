@@ -1,6 +1,3 @@
-
-
-
 # Data
 
 ## Operations
@@ -139,8 +136,10 @@ Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forec
 * [ATO Map](https://wfrc.org/ato-map/)
 * [Housing ATO Calculator Map](https://wfrc.org/housing-ato-calculator-map/)
 * [Household Job Forecast Map](https://wfrc.org/household-job-forecast-map/)
-* [vizTool](https://www.wfrc.org/viztool-alph/)
-* [Total TDM Tool](https://www.wfrc.org/ttt/) (pre-alpha)
+
+### ArcGIS 
+
+* [vizTool](https://www.wfrc.org/viztool-beta/)
 
 ## General visualization tools
 

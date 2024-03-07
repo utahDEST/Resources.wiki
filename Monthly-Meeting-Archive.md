@@ -2,9 +2,15 @@
 
 ## February
 
-I-24 MOTION project, as well as other data projects the department has going on.
+VSL, Circles and I-24 Motion
+
+* VSL: Lane-Specific Congestion and Speed Management
+* CIRCLES: On-road Mixed Traffic Study
+* I-24 MOTION Project: Intense Corridor Monitoring and Data Analysis
 
 **Blaine Leonard**, UDOT Transportation Technology Engineer
+
+[presentation recording](https://drive.google.com/file/d/1WkGW58qJMqM36Yuy1xu_4q2wna15HhD2/view)
 
 # 2023
 
@@ -18,11 +24,11 @@ Downloading and Processing Census ACS & LEHD Data via RStudio
 
 ## September
 
-Demo - Forecasting Traffic Volumes: Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook [jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts)
+Demo - Forecasting Traffic Volumes: Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook
 
 **Bill Hereth**, WFRC Analytics Group
 
-[presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing)
+[presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing) [jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts)
 
 ## August
 

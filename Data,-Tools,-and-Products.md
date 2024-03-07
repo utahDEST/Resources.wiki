@@ -100,37 +100,49 @@ SQL Databases
 
 # Products
 
-Operations
-UDOT
+## Operations
 
+## Safety
 
-
-Safety
 Dashboard tools - Power BI, Tableau
 
-Planning
-ArcGIS Pro / Jupyter Notebook Tools
-Statewide
-K-12 Enrollment
-WFRC
-ATO Impact Tool – Bert
-ArcGIS Maps SDK for JavaScript
-Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forecasting)
-ArcGIS Web AppBuilder (WAB) Interactive Web Apps 
-Statewide (hosted by WFRC)
-[CCS Factors Map](https://wfrc.org/ccs-factors-map/)
-WFRC
-[Traffic Volume Map](https://wfrc.org/traffic-volume-map/)
-[Traffic Congestion V/C Map](https://wfrc.org/traffic-vc-map/)
-[Small Districts OD Map](https://wfrc.org/small-districts-od-map/)
-[Commuter Flow Map](https://wfrc.org/testing/commuter-flow-map/)
-[ATO Map](https://wfrc.org/ato-map/)
-[Housing ATO Calculator Map](https://wfrc.org/housing-ato-calculator-map/)
-[Household Job Forecast Map](https://wfrc.org/household-job-forecast-map/)
-[Total TDM Too ](https://www.wfrc.org/ttt/) (pre-alpha)
+## Planning
 
-General visualization tools
-ArcGIS Web AppBuilder
-Leaflet
-Plotly
-R-Shiny
+### ArcGIS Pro / Jupyter Notebook Tools
+
+#### Statewide
+
+K-12 Enrollment
+
+#### WFRC
+
+Access-to-Opportunities (ATO) Impact Tool
+
+### ArcGIS Maps SDK for JavaScript
+
+Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forecasting)
+
+### ArcGIS Web AppBuilder (WAB) Interactive Web Apps 
+
+#### Statewide (hosted by WFRC)
+
+* [Traffic Volume Map](https://wfrc.org/traffic-volume-map/)
+* [CCS Factors Map](https://wfrc.org/ccs-factors-map/)
+
+#### WFRC
+
+* [Traffic Congestion V/C Map](https://wfrc.org/traffic-vc-map/)
+* [Small Districts OD Map](https://wfrc.org/small-districts-od-map/)
+* [Commuter Flow Map](https://wfrc.org/testing/commuter-flow-map/)
+* [ATO Map](https://wfrc.org/ato-map/)
+* [Housing ATO Calculator Map](https://wfrc.org/housing-ato-calculator-map/)
+* [Household Job Forecast Map](https://wfrc.org/household-job-forecast-map/)
+* [vizTool](https://www.wfrc.org/viztool-alph/)
+* [Total TDM Tool](https://www.wfrc.org/ttt/) (pre-alpha)
+
+## General visualization tools
+
+* ArcGIS Web AppBuilder
+* Leaflet
+* Plotly
+* R-Shiny

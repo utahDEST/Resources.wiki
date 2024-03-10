@@ -4,8 +4,7 @@
 
 * Prompt Engineering: Using ChatGPT as Your Data Science Intern
 
-* Map Magic: Crafting Your First ArcGIS JavaScript API Site for Interactive Mapping
-
+* Map Magic: Crafting Your First ArcGIS Maps SDK for JavaScript Site for Interactive Mapping
 
 
 # 2024

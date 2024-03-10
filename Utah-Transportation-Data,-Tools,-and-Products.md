@@ -125,9 +125,10 @@ Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forec
 
 ### ArcGIS Web AppBuilder (WAB) Interactive Web Apps 
 
-#### Statewide (hosted by WFRC)
+#### Statewide
 
-* [Traffic Volume Map](https://wfrc.org/traffic-volume-map/)
+* [Utah Household and Job Forecast Map](https://unifiedplan.org/utah-household-job-forecast-map)
+* [Traffic Volume Map](https://unifiedplan.org/traffic-volume-map/)
 * [CCS Factors Map](https://wfrc.org/ccs-factors-map/)
 
 #### WFRC
@@ -142,7 +143,6 @@ Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forec
 ### ArcGIS Maps SDK for JavaScript
 
 #### Statewide
-* Statewide Socioeconomic Forecasts [utah-household-job-forecast-map](https://unifiedplan.org/utah-household-job-forecast-map)
 
 #### WFRC
 * WFRC's [vizTool](https://www.wfrc.org/viztool-beta/)

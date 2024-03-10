@@ -14,12 +14,7 @@
 
 * Interactive Documentation Unleashed: Crafting Engaging Content with _Quarto_
 
-* vizGuts: Dissection of a Programmatically-Built Web App using _ArcGIS Maps SDK for JavaScript_
-
-* vizTrends: Visualizing WF Travel Model Trends through Chart.js using _ArcGIS Maps SDK for JavaScript_
-
-* vizMap: Visualizing WF Travel Model Spatial Data through _ArcGIS Maps SDK for JavaScript_
-
+* WFRC's vizTool: Using a Programmatically-Built Web App to visualize WF Model Trends, Spatial Data & More
 
 # 2024
 

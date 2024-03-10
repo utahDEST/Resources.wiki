@@ -1,6 +1,10 @@
 # Upcoming Meeting Ideas
 
-* Demo: Creating a Simple ArcGis Javascript API Website
+* Navigating Utah's Transportation Data Landscape: A New Wiki for Data, Tools, and Products
+
+* Prompt Engineering: Wielding ChatGPT to Become your Data Scientist Intern
+
+* Map Magic: Crafting Your First ArcGIS JavaScript API Site for Interactive Mapping
 
 
 

@@ -26,8 +26,8 @@
 
 ### Surveys
 
-* Utah Household Travel Survey (2012, 2023 update underway)
-* UTA On-Board Travel Survey (2019, 2023 update anticipated)
+* Utah Household Travel Survey (2012, 2024 update underway)
+* UTA On-Board Travel Survey (2023)
 
 ### Produced Data
 
@@ -37,7 +37,6 @@ Traffic on Utah Highways (Historic AADT)
 
 #### WFRC
 
-* Transit On-Board survey
 * Socioeconomic forecast data
 * Travel forecast data
 * Access to Opportunities forecasts

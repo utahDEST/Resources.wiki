@@ -1,7 +1,5 @@
 # Upcoming Presentation Ideas
 
-* Navigating Utah's Transportation Data Landscape: A New Wiki for Data, Tools, and Products
-
 * Prompt Engineering: Using _ChatGPT_ as Your Data Science Intern
 
 * Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
@@ -25,6 +23,7 @@
 
 ## March
 
+* Navigating Utah's Transportation Data Landscape: A New Wiki for Data, Tools, and Products
 
 ## February
 

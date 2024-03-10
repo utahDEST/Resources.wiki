@@ -1,4 +1,4 @@
-![](https://github.com/utahDEST/Resources/blob/main/uDEST-Data-Tools-Projects.png)
+<img src="https://github.com/utahDEST/Resources/blob/main/uDEST-Data-Tools-Projects.png" style="width: 20%;">
 
 # Data
 

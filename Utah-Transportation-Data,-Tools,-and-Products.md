@@ -208,7 +208,7 @@ As an example of the type of information you can access in the map, for Herriman
 
 TAZ-based Access to Opportunities (ATO) data can now be accessed from the [WFRC ATO webmap](https://wfrc.org/ato-map/). The web map also displays a trend line for each TAZ that factors in future land use and transportation system performance at that location relative to the regional average. The ATO webmap now has the ability to display ATO adjusted for subsets (ex. Northern Davis County) of the Wasatch Front that was previously available in static PDF maps.
 
-#### Wasatch Front Housing ATO Calculator Map ([app](https://wfrc.org/housing-ato-calculator-map/))
+#### Wasatch Front Housing ATO Calculator Map ([webapp](https://wfrc.org/housing-ato-calculator-map/))
 
 Housing continues to be a key issue along the Wasatch Front. As communities work to address housing demand challenges, it’s important to understand the differing levels of access to opportunities (ATO) that various locations provide to their residents. As promised, we’ve expanded our Housing Suitability tool, originally built this summer for Weber County, to work for cities in Weber, Davis, Salt Lake, and Utah counties.
 

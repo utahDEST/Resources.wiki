@@ -139,9 +139,14 @@ Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forec
 * [Housing ATO Calculator Map](https://wfrc.org/housing-ato-calculator-map/)
 * [Household Job Forecast Map](https://wfrc.org/household-job-forecast-map/)
 
-### ArcGIS 
+### ArcGIS Maps SDK for JavaScript
 
-* [vizTool](https://www.wfrc.org/viztool-beta/)
+#### Statewide
+* Statewide Socioeconomic Forecasts [utah-household-job-forecast-map](https://unifiedplan.org/utah-household-job-forecast-map)
+
+#### WFRC
+* WFRC's [vizTool](https://www.wfrc.org/viztool-beta/)
+
 
 ## General visualization tools
 

@@ -4,8 +4,6 @@
 
 ## Operations
 
-### 3rd Party Data
-
 * Signal data: [ATSPM: Automated Traffic Signal Performance Measures](https://udottraffic.utah.gov/atspm/)
 * [ClearGuide](https://www.iteris-clearguide.com/)
 * [PeMS: Performance Measurement System](https://udot.iteris-pems.com/)

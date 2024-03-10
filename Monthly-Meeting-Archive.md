@@ -14,7 +14,7 @@
 
 * Interactive Documentation Unleashed: Crafting Engaging Content with _Quarto_
 
-* vizGuts: Dissection of a Programmatically-built Web App using _ArcGIS Maps SDK for JavaScript_
+* vizGuts: Dissection of a Programmatically-Built Web App using _ArcGIS Maps SDK for JavaScript_
 
 * vizTrends: Visualizing WF Travel Model Trends through Chart.js using _ArcGIS Maps SDK for JavaScript_
 

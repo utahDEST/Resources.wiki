@@ -2,15 +2,23 @@
 
 * Navigating Utah's Transportation Data Landscape: A New Wiki for Data, Tools, and Products
 
-* Prompt Engineering: Using ChatGPT as Your Data Science Intern
+* Prompt Engineering: Using _ChatGPT_ as Your Data Science Intern
 
-* Map Magic: Crafting Your First ArcGIS Maps SDK for JavaScript Site for Interactive Mapping
+* Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
 
-* Unlocking Housing Insights: Developing the Housing Inventory Explorer
+* Unlocking Housing Insights: Developing the _Housing Inventory Explorer_ using _ArcGIS Maps SDK for JavaScript_
 
-* Effortless Repo Management: Mastering Git with GitKraken
+* Effortless Repo Management: Mastering _Git_ with _GitKraken_
 
-* Site in a Snap: Building an Instant Website with Jekyll and GitHub Pages
+* Site in a Snap: Building an Instant Website with _Jekyll_ and _GitHub Pages_
+
+* Interactive Documentation Unleashed: Crafting Engaging Content with _Quarto_
+
+* vizGuts: Dissection of a Programmatically-built Web App using _ArcGIS Maps SDK for JavaScript_
+
+* vizTrends: Visualizing WF Travel Model Trends through Chart.js using _ArcGIS Maps SDK for JavaScript_
+
+* vizMap: Visualizing WF Travel Model Spatial Data through _ArcGIS Maps SDK for JavaScript_
 
 
 # 2024

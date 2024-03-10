@@ -1,4 +1,4 @@
-# Upcoming Meeting Ideas
+# Upcoming Presentation Ideas
 
 * Navigating Utah's Transportation Data Landscape: A New Wiki for Data, Tools, and Products
 
@@ -6,16 +6,17 @@
 
 * Map Magic: Crafting Your First ArcGIS Maps SDK for JavaScript Site for Interactive Mapping
 
+* Unlocking Housing Insights: Developing the Housing Inventory Explorer
+
+* Effortless Repo Management: Mastering Git with GitKraken
+
+* Site in a Snap: Building an Instant Website with Jekyll and GitHub Pages
+
 
 # 2024
 
 ## March
 
-**Site in a Snap: Building an Instant Website with Jekyll and GitHub Pages**
-
-_Bill Hereth & Chris Day, WFRC Analytics Group_
-
-https://docs.google.com/document/d/1Py8Ml5GpC47d1nS2Cks_qv5a7thzSBU3lmc33RcC8Cs/edit?usp=sharing
 
 ## February
 

@@ -10,7 +10,7 @@
 
 **Site in a Snap: Building an Instant Website with Jekyll and GitHub Pages**
 
-_Bill Hereth, WFRC Analytics Group_
+_Bill Hereth & Chris Day, WFRC Analytics Group_
 
 https://docs.google.com/document/d/1Py8Ml5GpC47d1nS2Cks_qv5a7thzSBU3lmc33RcC8Cs/edit?usp=sharing
 

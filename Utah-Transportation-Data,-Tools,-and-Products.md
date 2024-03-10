@@ -145,7 +145,9 @@ Statewide traffic forecast [Adjust and Review Tool](http://wfrc.org/art-of-forec
 #### Statewide
 
 #### WFRC
-* WFRC's [vizTool](https://www.wfrc.org/viztool-beta/)
+
+* [Housing Inventory Explorer](https://wfrc.org/housing-inventory-explorer/)
+* [vizTool](https://www.wfrc.org/viztool-beta/)
 
 
 ## General visualization tools

@@ -1,6 +1,6 @@
 # Upcoming Presentation Ideas
 
-* Exploring the New Utah Household Travel Survey - A _R-Studio Shiny App_
+* Exploring the New Utah Household Travel Survey - Example of a _R-Studio Shiny App_
 
 * Prompt Engineering: Using _ChatGPT_ as Your Data Science Intern
 

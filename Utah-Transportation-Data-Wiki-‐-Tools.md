@@ -31,13 +31,19 @@ Contribute some safety tools info to the wiki
 
 ## GitHub
 
-* Github for Planners Webcast - Many existing trends of digitalization in planning have been accelerated during the pandemic. The importance of software and data in planning have taken a new meaning as cities look to do everything from leveraging AI to managing their curbs. When we hear "Data is the new oil" or "Code is the new concrete", understanding how the refineries and mixers operate might be a good idea. GitHub is a widely used distributed collaboration platform in the tech industry, as a tool for knowledge sharing, software development,  and collaboration. David Wasserman, Data Science Practice Lead at Alta Planning & Design and Marshall Ballard, Associate at Fehr & Peers, will provide some background information on Git & GitHub and how planners can use them through a short demo of APA Technology Division's new planning-technology-resources Github Repository and how you can get involved. Q&A will follow.
+### Github for Planners Webcast
+
+Many existing trends of digitalization in planning have been accelerated during the pandemic. The importance of software and data in planning have taken a new meaning as cities look to do everything from leveraging AI to managing their curbs. When we hear "Data is the new oil" or "Code is the new concrete", understanding how the refineries and mixers operate might be a good idea. GitHub is a widely used distributed collaboration platform in the tech industry, as a tool for knowledge sharing, software development,  and collaboration. David Wasserman, Data Science Practice Lead at Alta Planning & Design and Marshall Ballard, Associate at Fehr & Peers, will provide some background information on Git & GitHub and how planners can use them through a short demo of APA Technology Division's new planning-technology-resources Github Repository and how you can get involved. Q&A will follow.
 
 [YouTube link](https://www.youtube.com/watch?v=gVa4d728T0k)
 
 ## Jupyter Notebook
 
-* Demo - Forecasting Traffic Volumes: Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook, Bill Hereth, WFRC Analytics Group ([presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing)/[jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts))
+### Demo - Forecasting Traffic Volumes
+
+Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook, Bill Hereth, WFRC Analytics Group
+
+([presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing)/[jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts))
 
 # General data analysis tools
 

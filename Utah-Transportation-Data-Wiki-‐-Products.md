@@ -1,13 +1,6 @@
 [Utah Transportation Data Wiki](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Data](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki-%E2%80%90-Data)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Tools](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki-%E2%80%90-Tools/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Products**
 
 
-# General visualization tools
-
-* ArcGIS Web AppBuilder
-* Leaflet
-* Plotly
-* R-Shiny
-
 # Operations
 
 # Safety
@@ -167,3 +160,12 @@ In the map a number of location-based factors are easily selected, prioritized, 
 This map was created as part of the [Weber County Housing Affordability and Access Study](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit), a project funded through the WFRC administered [Transportation and Land Use Connection (TLC) program](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit). We’ll be working to provide similar information in a region-wide map expected later this year.
 
 ([app](https://wfrc.org/weber-housing-map/))
+
+
+
+# General visualization tools
+
+* ArcGIS Web AppBuilder
+* Leaflet
+* Plotly
+* R-Shiny

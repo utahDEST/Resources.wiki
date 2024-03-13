@@ -44,6 +44,8 @@ Traffic on Utah Highways (Historic AADT)
 * Transit ridership forecasts
 * Travel demand model results
 
+**WFRC Data Portal:** https://data.wfrc.org/
+
 ## 3rd Party Data
 
 * [StreetLight](https://insight.streetlightdata.com/)

@@ -10,25 +10,31 @@ ATSPM's show real-time and historical functionality at signalized intersections.
 
 **Website:** https://udottraffic.utah.gov/atspm
 
-## ClearMobility
+## UDOT Traffic Operations Data
 
-ClearData is the enhanced mobility data output of the Iteris ClearMobility Cloud, a suite of data integration and analytics engines that aggregates and validates both proprietary and diversely sourced data inputs, including incidents, construction and connected vehicle GPS probes. It is seamlessly integrated with ClearGuide, Iteris’ traffic analytics solution, which UDOT has subscribed to since 2017.
+UDOT’s Traffic Management Division manages two data sources: Point sensors and aggregate probe data.
 
-Following processing and quality assurance, ClearData reflects real-time road conditions and is delivered to clients via subscription-based direct data feeds, application programming interfaces (APIs), or, in UDOT’s case, through ClearGuide.
+Raw and aggregated speed, volume and classification data in 5-minute bins for all Traffic Monitoring Station (TMS) sensors on UDOT roads. Data is available within five minutes using the [Freeway PeMS](https://udot.iteris-pems.com/) website. See [training videos](https://www.udot.utah.gov/connect/business/traffic-data/traffic-operations-data/) for additional information.
+Statewide speed, travel time, delay and reliability data are available through the [ClearGuide](https://ut.iteris-clearguide.com/) website. Data is available with 20 minutes. Access is restricted to UDOT projects. See [training videos](https://www.udot.utah.gov/connect/business/traffic-data/traffic-operations-data/) for additional information.
 
-Under this new multi-year DaaS contract, Iteris will provide real-time and historic traffic data, adding powerful new transportation information that expands ClearGuide’s capabilities to provide real-time and historical visualizations to help UDOT users make informed operational traffic management decisions.
+**Source Website:** https://www.udot.utah.gov/connect/business/traffic-data/traffic-operations-data/
 
-ClearData will provide UDOT with greater flexibility and agility in working with agency partners on planning, operations and special projects. For the first time, the agency can share the resulting data analyses with other agencies inside the state for a truly collaborative environment. This was a key factor in the state’s selection of Iteris as its data vendor.
 
-**Source Article:** [Iteris Awarded $1.3 Million Data-as-a-Service Contract from Utah Department of Transportation](https://finance.yahoo.com/news/iteris-awarded-1-3-million-123000312.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAIHfZY2FlAW1F3e-loEVeCcpmFEOJn9wO_SjAmXqYwe6BZG6kIhJ6CVym_LCSwB_VxmAYoOnyMglNUXYihaDKSpoBWXUkNM92FX_h997Guk5Ezdqkbhlju9VYuVhQzCVM5q7tKjEwxQii8MX_H6kCONEqzCjnEqnbLL1-CBDKAWq)
+### Statewide Speed Data (Probe data)
+
+UDOT purchases aggregated speed data for all state roads. This data is used for traffic operations analysis and travel time messaging on Variable Message Signs and [UDOT Traffic](https://udottraffic.utah.gov/) maps.
+
+This data is available through the [ClearGuide ](https://ut.iteris-clearguide.com/map)website. Access is currently limited to UDOT staff and consultants working on UDOT projects.
 
 **Website:** https://www.iteris-clearguide.com
 
-## Performance Measurement System (PeMS)
+### Traffic Monitoring Stations (Point data)
 
-The traffic data displayed on the map is collected in real-time from roadway detectors. PeMS is also an Archived Data User Service (ADUS) that provides tools for historical data analysis. To use this site, you must apply for an account.
+UDOT has over 720 Traffic Monitoring Stations (TMS) installed on state roads, concentrated in urban areas. These sensors collect vehicle speed, volume and classification data by lane, including ramps.
 
-**Website:** [Performance Measurement System (PeMS](https://udot.iteris-pems.com/)
+The primary purpose of the TMS sensors is to provide real-time data to UDOT’s ramp meters, Express Lanes system, and travel time messaging on Variable Message Signs and [UDOT Traffic](https://udottraffic.utah.gov/) maps. This data is also used extensively for traffic operations analysis and transportation planning.
+
+Data from TMS can be accessed through the [Freeway PeMS website](https://udot.iteris-pems.com/). [Click here](https://udot.iteris-pems.com/?dnode=apply) to apply for an account.
 
 # Safety
 
@@ -36,25 +42,37 @@ The traffic data displayed on the map is collected in real-time from roadway det
 
 # Planning
 
-## Primary Source Data
-
-* Roadway continuous count station data 
-* Parcel data
-* UTA boardings and alightings
-* UTA routes and schedules (GTFS)
-
-### Surveys
+## Surveys
 
 * Utah Household Travel Survey (2012, 2024 update underway)
 * UTA On-Board Travel Survey (2023)
 
-## Produced Data
+## UDOT Traffic Statistics
 
-### Statewide
+Traffic statistics include Annual Average Daily Traffic (AADT) and Vehicle Miles Traveled (VMT). Due to the large amount of statistically significant calculations and reporting regulations, this data typically takes several months to prepare.
 
-Traffic on Utah Highways (Historic AADT)
+**Source Website:** https://www.udot.utah.gov/connect/business/traffic-data/traffic-statistics/
 
-### WFRC
+### Annual Average Daily Traffic (AADT)
+
+The total volume of vehicle traffic of a highway or road for a year divided by 365 days. It is meant to represent traffic on a typical day of the year. The AADT reports and map are updated annually and are available in the summer/fall after the completed year.
+[Google Earth Map](https://www.udot.utah.gov/connect/docs/aadt-google-map/) – Click on the roadway sections colored in red, blue, and green to display the current and historical AADT. (NOTE: You must have Google Earth installed on your computer to view this map. Please click [here](https://www.google.com/earth/versions/) to download a free copy of Google Earth Pro for Desktop.) Updated annually by August after the previous year has been completed.
+
+[AADT History](https://drive.google.com/drive/folders/12viSRNxzX25uKvS2I1tO0m9-42dRkTZo?usp=sharing) – Rounded and Unrounded AADT history for State and Federal-Aided roadways. Updated annually by August after the previous year has been completed.
+
+[Truck Traffic](https://drive.google.com/drive/folders/12yEwu2zXh-FTB92O0l7TwjG8zBkJprTu?usp=sharing) – Unrounded AADT’s with Single Unit and Combination truck percentages for State routes only. Updated annually by August after the previous year has been completed.
+
+### Hourly Volumes from Continuous Count Station (CCS)
+
+[CCS Hourly Volumes](https://drive.google.com/drive/folders/1ZYy-WkICLOp1482vwEbTc5UvLItbWs4y) (1990-Present) – Google Sheet files that contain hourly volumes by lane. Updated annually within 6 weeks after the end each month.
+
+### Vehicle Miles of Travel (VMT)
+
+Vehicle Miles of Travel (VMT) are a measure of the total amount of miles traveled in a year. This is calculated by taking Annual Average Daily Traffic (AADT) and mile length for a specific section and summing them by all sections being used and reported for. A key point in Daily VMT is that it is the daily average, not yearly. For yearly averages of VMT (Annual VMT), the daily calculation is multiplied by 365.25.
+[Historical VMT Dashboard](https://datastudio.google.com/s/r6teyTHvusA) – Annual VMT matching UDOT’s HPMS submission to FHWA. Data within the dashboard is reported by Year, Functional Class, and Ownership. Updated Annually by August after the previous year has completed.
+[Annual VMT by County (Google Sheet)](https://docs.google.com/spreadsheets/d/1XGWtTkC1h9U1Vfbq5TvFCa4w6fwf4hjSOOdWgtfGgYc/edit?usp=sharing) – Historical VMT and Cumulative Estimated VMT for the current year up to the present Month. Updated Monthly within 6 weeks after the end of each month.
+
+## WFRC
 
 * Roadway and transit segments
 * Socioeconomic forecast data

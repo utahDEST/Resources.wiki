@@ -4,9 +4,21 @@
 
 # Operations
 
-* Signal data: [ATSPM: Automated Traffic Signal Performance Measures](https://udottraffic.utah.gov/atspm/)
-* [ClearGuide](https://www.iteris-clearguide.com/)
-* [PeMS: Performance Measurement System](https://udot.iteris-pems.com/)
+## Automated Traffic Signal Performance Measures
+
+ATSPM's show real-time and historical functionality at signalized intersections. This allows traffic engineers to directly measure what previously could only be estimated and modeled.
+
+**Website:** https://udottraffic.utah.gov/atspm
+
+## ClearMobility
+
+**Website:** https://www.iteris-clearguide.com
+
+## Performance Measurement System (PeMS)
+
+The traffic data displayed on the map is collected in real-time from roadway detectors. PeMS is also an Archived Data User Service (ADUS) that provides tools for historical data analysis. To use this site, you must apply for an account.
+
+**Website:** [Performance Measurement System (PeMS](https://udot.iteris-pems.com/)
 
 # Safety
 
@@ -18,7 +30,6 @@
 
 * Roadway continuous count station data 
 * Parcel data
-* UTA on-board survey
 * UTA boardings and alightings
 * UTA routes and schedules (GTFS)
 
@@ -55,6 +66,3 @@ Consultant access available as needed: contact Natalia Brown, UDOT
 
 * Google BigQuery
 * SQL Databases
-
-
-

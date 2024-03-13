@@ -4,7 +4,7 @@
 
 # Operations
 
-## UTA Data Portal
+## Utah Transit Authority (UTA) Data Portal
 
 **Website:** https://data-rideuta.opendata.arcgis.com/
 

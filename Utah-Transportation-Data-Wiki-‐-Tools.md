@@ -15,27 +15,43 @@ Contribute some safety tools info to the wiki
 * [Residential Capacity Tool](https://github.com/WFRCAnalytics/Residential-Capacity)
 
 ## Land use models
-* REMM
-* Statewide land use forecast tool
 
-## Travel demand models (see www.utahmug.org)
+Land use models are created to help forecast socioeconomics into the future.
+
+### Real Estate Market Model (REMM)
+
+The WFRC/MAG REMM relies on best available resources to project future residential and employment-related development activity for the Wastach Front using the UrbanSim modeling platform.
+
+More information: https://wfrc.org/programs/models-forecasting/
+
+Contact: Andy Li and Josh Reynolds, WFRC
+
+### Statewide land use forecast tool
+
+Contact: Natalia Brown, UDOT
+
+## Travel demand models
+
+Travel demand models help produce information for future conditions for a variety of scenarios. Most models include roadway volumes. The travel demand models in the state are by geography:
 
 * Cache
 * Dixie
-* Summit/Wasatch
-* Utah Statewide Model (USTM)
+* Summit/Wasatch (UDOT/MAG)
+* Utah Statewide Model (USTM) for areas outside of other models
 * Wasatch Front
 * Wasatch Front Bike Model
+
+For more information, visit the Utah Travel Demand Model Users Group: https://www.utahmug.org
 
 # Foundational tools
 
 ## GitHub
 
-### Github for Planners Webcast
+### GitHub for Planners Webcast
 
 Many existing trends of digitalization in planning have been accelerated during the pandemic. The importance of software and data in planning have taken a new meaning as cities look to do everything from leveraging AI to managing their curbs. When we hear "Data is the new oil" or "Code is the new concrete", understanding how the refineries and mixers operate might be a good idea. GitHub is a widely used distributed collaboration platform in the tech industry, as a tool for knowledge sharing, software development,  and collaboration. David Wasserman, Data Science Practice Lead at Alta Planning & Design and Marshall Ballard, Associate at Fehr & Peers, will provide some background information on Git & GitHub and how planners can use them through a short demo of APA Technology Division's new planning-technology-resources Github Repository and how you can get involved.
 
-[YouTube link](https://www.youtube.com/watch?v=gVa4d728T0k)
+Presentation: https://www.youtube.com/watch?v=gVa4d728T0k
 
 ## Jupyter Notebook
 
@@ -43,9 +59,11 @@ Many existing trends of digitalization in planning have been accelerated during 
 
 Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook, Bill Hereth, WFRC Analytics Group
 
-([presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing)/[jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts))
+Presentation: https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing
 
-# Web App Development Tools
+Jupyter Notebook: https://github.com/utahDEST/Demo-Linear-Forecasts
+
+# Tools to create charts and maps
 
 ## ArcGIS Web AppBuilder (Developer Edition)
 
@@ -61,3 +79,10 @@ Getting started: You can follow WFRC's getting started guide on how to setup Web
 * Python
 * RStudio
 * SQL
+
+# Tools to create charts and maps
+
+* ArcGIS Web AppBuilder
+* Leaflet
+* Plotly
+* R-Shiny

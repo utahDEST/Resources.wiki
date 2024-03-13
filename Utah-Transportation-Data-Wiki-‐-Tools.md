@@ -45,6 +45,17 @@ Linear Regression and Extrapolation of UDOT AADT Data in a Jupyter Notebook, Bil
 
 ([presentation link](https://drive.google.com/file/d/18SFsg1KPCAO5ZCxRx-HVN9UARaj0gZXa/view?usp=sharing)/[jupyter notebook link](https://github.com/utahDEST/Demo-Linear-Forecasts))
 
+# Web App Development Tools
+
+## ArcGIS Web AppBuilder (Developer Edition)
+
+Create custom widgets and themes for ArcGIS Web AppBuilder.
+
+Esri download: https://support.esri.com/en-us/products/arcgis-web-appbuilder
+
+Getting started: You can follow WFRC's getting started guide on how to setup Web AppBuilder:  https://docs.google.com/document/d/11b0Fe9J8dco4BHrNg_O_IdgLbltRcUx0XP3d9i1CXWc/edit?usp=sharing
+
+
 # General data analysis tools
 
 * Python

@@ -48,6 +48,12 @@ Data from TMS can be accessed through the [Freeway PeMS website](https://udot.it
 
 # Planning
 
+## Planning Data Resources at Utah Geospatial Resource Center (URGC)
+
+Website: https://gis.utah.gov/data/planning/
+
+Contact: [Bert Granberg, WFRC](mailto:bgranberg@wfrc.org)
+
 ## Surveys
 
 * Utah Household Travel Survey (2012, 2024 update underway)

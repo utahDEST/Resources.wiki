@@ -36,24 +36,6 @@ UDOT maintains 187 Continuous Count Stations throughout the state. Every two yea
 
 **Contact:** [Bill Hereth, WFRC](mailto:bhereth@wfrc.org)
 
-## ArcGIS Pro / Jupyter Notebook Tools
-
-### Utah State K-12 Enrollment Calculation ArcGIS Pro Jupyter Notebook
-
-This notebook contains In preparing data for statewide travel demand models, this notebook using data from the UGRC [Schools & Libraries datasets](https://gis.utah.gov/data/society/schools-libraries/).
-
-**Repo:** https://github.com/WFRCAnalytics/K-12-Enrollment
-
-**Contact:** [Bill Hereth, WFRC](mailto:bhereth@wfrc.org)
-
-### WFRC Access-to-Opportunities (ATO) Impact Tool
-
-This tool measures the change in access-to-opportunities around a proposed project.
-
-**Repo:** https://github.com/WFRCAnalytics/ATO-Impact-Tool
-
-**Contact:** [Josh Reynolds, WFRC](mailto:jreynolds@wfrc.org)
-
 ## ArcGIS Maps SDK for JavaScript
 
 ### Utah Planning Agencies _Adjust & Review Tool for Traffic Volume and Transit Ridership Forecasts_

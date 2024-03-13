@@ -12,6 +12,16 @@ ATSPM's show real-time and historical functionality at signalized intersections.
 
 ## ClearMobility
 
+ClearData is the enhanced mobility data output of the Iteris ClearMobility Cloud, a suite of data integration and analytics engines that aggregates and validates both proprietary and diversely sourced data inputs, including incidents, construction and connected vehicle GPS probes. It is seamlessly integrated with ClearGuide, Iteris’ traffic analytics solution, which UDOT has subscribed to since 2017.
+
+Following processing and quality assurance, ClearData reflects real-time road conditions and is delivered to clients via subscription-based direct data feeds, application programming interfaces (APIs), or, in UDOT’s case, through ClearGuide.
+
+Under this new multi-year DaaS contract, Iteris will provide real-time and historic traffic data, adding powerful new transportation information that expands ClearGuide’s capabilities to provide real-time and historical visualizations to help UDOT users make informed operational traffic management decisions.
+
+ClearData will provide UDOT with greater flexibility and agility in working with agency partners on planning, operations and special projects. For the first time, the agency can share the resulting data analyses with other agencies inside the state for a truly collaborative environment. This was a key factor in the state’s selection of Iteris as its data vendor.
+
+**Source Article:** [Iteris Awarded $1.3 Million Data-as-a-Service Contract from Utah Department of Transportation](https://finance.yahoo.com/news/iteris-awarded-1-3-million-123000312.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAIHfZY2FlAW1F3e-loEVeCcpmFEOJn9wO_SjAmXqYwe6BZG6kIhJ6CVym_LCSwB_VxmAYoOnyMglNUXYihaDKSpoBWXUkNM92FX_h997Guk5Ezdqkbhlju9VYuVhQzCVM5q7tKjEwxQii8MX_H6kCONEqzCjnEqnbLL1-CBDKAWq)
+
 **Website:** https://www.iteris-clearguide.com
 
 ## Performance Measurement System (PeMS)

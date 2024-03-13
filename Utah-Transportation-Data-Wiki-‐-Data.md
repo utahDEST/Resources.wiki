@@ -18,7 +18,6 @@
 
 * Roadway continuous count station data 
 * Parcel data
-* Household travel survey
 * UTA on-board survey
 * UTA boardings and alightings
 * UTA routes and schedules (GTFS)

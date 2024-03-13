@@ -4,6 +4,12 @@
 
 # Operations
 
+# UTA Data Portal
+
+**Website:** https://data-rideuta.opendata.arcgis.com/
+
+**Contact:** [Jim Wadley, UTA](mailto:jwadley@rideuta.com)
+
 ## Automated Traffic Signal Performance Measures
 
 ATSPM's show real-time and historical functionality at signalized intersections. This allows traffic engineers to directly measure what previously could only be estimated and modeled.

@@ -9,6 +9,23 @@ Dashboard tools - Power BI, Tableau
 
 # Planning
 
+## R-Shiny Apps
+
+### Utah Move Transportation Survey
+
+The 2023 Utah Moves Transportation Survey was a statewide household travel survey (HTS) conducted in the Spring of 2023. The goal of the project was to collect day-to-day travel information from residents in the state to support travel demand modeling and other planning initatives.
+
+This survey was administered by Resource Systems Group (RSG) and sponsored by the Utah Department of Transportation (UDOT), the Utah Transit Authority (UTA), and Utah’s four metropolitan planning organizations:
+
+* Cache Metropolitan Planning Organization (Cache MPO)
+* Dixie Metropolitan Planning Organization (Dixie MPO)
+* Mountainland Association of Governments (MAG)
+* Wasatch Front Regional Council (WFRC)
+
+**Web App:** https://wfrc.shinyapps.io/2023-utah-household-travel-survey
+
+**Contact:** [Chris Day](mailto:cday@wfrc.org)
+
 ## Jupyter Notebook
 
 ### UDOT Roadway Segment Factors

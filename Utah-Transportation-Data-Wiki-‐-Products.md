@@ -79,21 +79,21 @@ Unique features: Javascript classes that allow modularized development and imple
 
 Web App: https://www.wfrc.org/viztool-beta
 
-Repo: https://github.com/WFRCAnalytics/izTool)
+Repo: https://github.com/WFRCAnalytics/vizTool
 
-Wiki: https://github.com/WFRCAnalytics/vizTool/wiki/Welcome-to-the-TDM%E2%80%90vizTool-wiki!
+Wiki: https://github.com/WFRCAnalytics/vizTool/wiki/vizTool-Wiki
 
 ## ArcGIS Web AppBuilder (Developer Edition)
 
 These products were built using the Developer Edition of Esri's Web App Builder. The structure of the app is created using Esri's online interface. And then a custom widget is typically added to the app where a user can modify html and javascript for custom functionality.
 
-See [Web App Development Tools](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki-%E2%80%90-Tools#web-app-development-tools) for info on how to develop
+See [Web App Development Tools](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki-%E2%80%90-Tools#web-app-development-tools) for info on how to develop these types of apps.
 
 ### Utah Household and Job Forecast Map
 
 The Utah Household and Job Forecast Map is an expansion statewide of the WFRC Household and Jobs Forecast web map.
 
-([webapp](https://unifiedplan.org/utah-household-job-forecast-map))
+Web App: https://unifiedplan.org/utah-household-job-forecast-map
 
 ### WFRC Household and Jobs Forecast Map
 
@@ -107,7 +107,7 @@ WFRC’s current household and jobs forecast update is expected to be finalized 
 
 The Household and Job Forecast Map lets you view projections for specific years, display and graph changes, intensities, and select from several geographic summary levels. Have fun touring our future projections, but don’t forget to come back to the present and do your part to keep us on the best path forward.
 
-([app](https://wfrc.org/household-job-forecast-map/))
+Web App: https://wfrc.org/household-job-forecast-map
 
 ### Utah Traffic Volume Map
 
@@ -126,9 +126,13 @@ UDOT maintains 187 Continuous Count Stations throughout the state. Every two yea
 
 What will congestion look like in the future. This map will show you.
 
-([webwapp](https://wfrc.org/traffic-vc-map/)/[repo](https://github.com/WFRCAnalytics/V-over-C-Map))
+Web App: https://wfrc.org/traffic-vc-map
 
-### Wastach Front StreetLight Index Trip Movement Estimates
+Repo: https://github.com/WFRCAnalytics/V-over-C-Map
+
+Contact: Bill Hereth, WFRC
+
+### Wasatch Front StreetLight Index Trip Movement Estimates
 
 “Where is everybody going?” – this is perhaps the key question for understanding how well our transportation system serves the region today, and for planning for our future.
 
@@ -142,7 +146,9 @@ Click the link to toggle to the map’s advanced mode, which displays emerging S
 
 The StreetLight datasets are another great information resource to add to our growing collection of regional travel information. Other tools include: the regional travel model and forecast, UDOT and UTA vehicle and ridership counting systems, commuting patterns gathered by the Census Bureau, and the statewide household travel survey just to name a few.
 
-([webapp](https://wfrc.org/small-districts-od-map/)/[repo](https://github.com/WFRCAnalytics/Small-Districts-OD-Map))
+Web App: https://wfrc.org/small-districts-od-map
+
+Repo: https://github.com/WFRCAnalytics/Small-Districts-OD-Map
 
 ### Wasatch Front Commuter Flow Map
 
@@ -156,7 +162,11 @@ This map features the most recent (2018) “origin - destination” data from th
 
 As an example of the type of information you can access in the map, for Herriman, 3.7% of its 17,200 working residents are employed in town and 20.8% of Herriman’s residents work within Salt Lake City. For Ogden, the same metrics are 34.4% living and working within Ogden’s boundaries, and 9.2% of its workers commuting to SLC.
 
-([webapp](https://wfrc.org/testing/commuter-flow-map/)/[repo](https://github.com/WFRCAnalytics/Census-LEHD-Commute-Patterns-Map))
+Contact: Chris Day, WFRC
+
+Web App : https://wfrc.org/testing/commuter-flow-map/
+
+Repo: https://github.com/WFRCAnalytics/Census-LEHD-Commute-Patterns-Map
 
 ### Wasatch Front Access-to-Opportunities
 
@@ -172,7 +182,9 @@ Simply put, the Housing Suitability Calculator tool lets you decide what criteri
 
 To get started, first use the map to click on a city or group of cities to analyze. Then, adjust the Custom Accessibility Factors and Weights to create a custom housing suitability map. After the map redraws, you can click on any single location and see how well it scores across all of the accessibility factors you’ve chosen. Here’s a more detailed ‘how-to’ walk through.
 
-[webapp](https://wfrc.org/housing-ato-calculator-map/)
+Contact: Bill Hereth, WFRC
+
+Web App: https://wfrc.org/housing-ato-calculator-map
 
 ### Weber County Housing Suitability
 
@@ -186,4 +198,6 @@ In the map a number of location-based factors are easily selected, prioritized, 
 
 This map was created as part of the [Weber County Housing Affordability and Access Study](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit), a project funded through the WFRC administered [Transportation and Land Use Connection (TLC) program](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit). We’ll be working to provide similar information in a region-wide map expected later this year.
 
-([app](https://wfrc.org/weber-housing-map/))
+Contact: Bill Hereth, WFRC
+
+Web App: https://wfrc.org/weber-housing-map

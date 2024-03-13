@@ -4,7 +4,7 @@
 
 # Operations
 
-# UTA Data Portal
+## UTA Data Portal
 
 **Website:** https://data-rideuta.opendata.arcgis.com/
 

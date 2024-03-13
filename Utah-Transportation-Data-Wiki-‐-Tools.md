@@ -16,7 +16,7 @@ Contribute some safety tools info to the wiki
 
 This tool was developed to help create estimates of build-out residential capacity along the Wasatch Front.
 
-The main data source is the parcel-level data used for WFRC/MAG's Real Estate Market Model (REMM), which includes housing types, unit counts, land values, improvement values, etc.
+The main data input is the parcel-level data used for WFRC/MAG's Real Estate Market Model (REMM), which includes housing types, unit counts, land values, improvement values, etc.
 
 The assumptions that go into this analysis include the following:
 

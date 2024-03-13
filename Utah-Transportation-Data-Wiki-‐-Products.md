@@ -15,19 +15,27 @@ Dashboard tools - Power BI, Tableau
 
 UDOT maintains 187 Continuous Count Stations throughout the state. Every two years the data is processed to prepare AADT seasonal and day-of-week adjustment factors for each class of roadway within the state. This information is used by WFRC and others for transportation planning purposes.
 
-([repo](https://github.com/WFRCAnalytics/UDOT-Segment-Factors))
+Repo: https://github.com/WFRCAnalytics/UDOT-Segment-Factors
+
+Contact: Bill Hereth, WFRC
 
 ## ArcGIS Pro / Jupyter Notebook Tools
 
 ### Utah State K-12 Enrollment Calculation ArcGIS Pro Jupyter Notebook
 
-In preparing data for statewide travel demand models, this notebook using data from the UGRC [Schools & Libraries datasets](https://gis.utah.gov/data/society/schools-libraries/).
+This notebook contains In preparing data for statewide travel demand models, this notebook using data from the UGRC [Schools & Libraries datasets](https://gis.utah.gov/data/society/schools-libraries/).
 
-([repo](https://github.com/WFRCAnalytics/K-12-Enrollment))
+Repo: https://github.com/WFRCAnalytics/K-12-Enrollment
+
+Contact: Bill Hereth, WFRC
 
 ### WFRC Access-to-Opportunities (ATO) Impact Tool
 
-([repo](https://github.com/WFRCAnalytics/ATO-Impact-Tool))
+This tool measures the change in access-to-opportunities around a proposed project.
+
+Repo: https://github.com/WFRCAnalytics/ATO-Impact-Tool
+
+Contact: Josh Reynolds, WFRC
 
 ## ArcGIS Maps SDK for JavaScript
 
@@ -37,17 +45,27 @@ The Adjust & Review Tool for Traffic Volume and Transit Ridership Forecasts app 
 
 In addition to the science of travel demand modeling, there is an art to it. This app is designed to help planners refine and polish the sometimes rough or quirky results of these models. use this tool to make adjustments to forecasts based on their professional judgment and understanding, considering the context of planned roadway projects, land use changes, and local understanding of travel behavior and patterns.
 
-([webapp](http://wfrc.org/art-of-forecasting)/[repo](https://github.com/WFRCAnalytics/Traffic-Volume-Forecasts))
+Unique features: Uses html edit boxes to manipulate values in editable ArcGIS Online features that allows user to interact with and update chart and map values.
+
+Web App: http://wfrc.org/art-of-forecasting
+
+Repo: https://github.com/WFRCAnalytics/Traffic-Volume-Forecasts
+
+Contact: Bill Hereth, WFRC
 
 ### WFRC Housing Inventory Explorer
 
-Imagine a time machine that lets you view, from way up high, when and where housing of all types has been added to the Wasatch Front. That's what the [newly updated WFRC Housing Unit Inventory web map](https://wfrc.org/housing-inventory-explorer/?geom=pt&x=-12453786&y=4983462&zoom=12&op=And) -- our featured map of the month for January -- lets you do. We've expanded the map's display and filtering capabilities and have updated the housing data to reflect conditions as of January 2022.
+Imagine a time machine that lets you view, from way up high, when and where housing of all types has been added to the Wasatch Front. That's what the [newly updated WFRC Housing Unit Inventory web map](https://wfrc.org/housing-inventory-explorer/?geom=pt&x=-12453786&y=4983462&zoom=12&op=And) lets you do. We've expanded the map's display and filtering capabilities and have updated the housing data to reflect conditions as of January 2022.
 
 The [list of key features](https://docs.google.com/document/d/1dmgoN0SSVyjYOIDhS_r3c9cc5MlXL709iMiZwK8l1XA/edit) in our updated map includes the ability to filter the housing data by city, [Wasatch Choice Vision](https://wasatchchoice.org/) centers, housing types, year built, and proximate freeway exits, transit stations, parks and trailheads. In addition to coloring the map and charts by housing type, you can switch to color schemes for built decade, land use intensity, and valuation.
 
 Enjoy your exploration of Wasatch Front's housing trends, choices, successes, and opportunities. We're partnering with [MAG](https://magutah.org/) to add data for Utah County in the near future.
 
-([webapp](https://wfrc.org/housing-inventory-explorer/)/[repo](https://github.com/WFRCAnalytics/Statewide-HH-Job-Forecast-Map))
+Web App: https://wfrc.org/housing-inventory-explorer
+
+Repo: https://github.com/WFRCAnalytics/Statewide-HH-Job-Forecast-Map
+
+Contact: Josh Reynolds, WFRC
 
 ### WFRC vizTool
 
@@ -57,10 +75,19 @@ So of course, either we need a very tall storage unit to store all this paper, o
 
 The vizTool is a programmatically-built web app that builds off a config file to fully customize the user experience in interacting with travel demand model data. The vizTool will be integrated with the Wasatch Front v9.1 TDM.
 
-([webapp](https://www.wfrc.org/viztool-beta/)/[repo](https://github.com/WFRCAnalytics/vizTool)/[wiki](https://github.com/WFRCAnalytics/vizTool/wiki/Welcome-to-the-TDM%E2%80%90vizTool-wiki!))
+Unique features: Javascript classes that allow modularized development and implementation as controlled through a config.json file.
 
+Web App: https://www.wfrc.org/viztool-beta
 
-## ArcGIS Web AppBuilder (WAB) Interactive Web Apps 
+Repo: https://github.com/WFRCAnalytics/izTool)
+
+Wiki: https://github.com/WFRCAnalytics/vizTool/wiki/Welcome-to-the-TDM%E2%80%90vizTool-wiki!
+
+## ArcGIS Web AppBuilder (Developer Edition)
+
+These products were built using the Developer Edition of Esri's Web App Builder. The structure of the app is created using Esri's online interface. And then a custom widget is typically added to the app where a user can modify html and javascript for custom functionality.
+
+See [Web App Development Tools](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data-Wiki-%E2%80%90-Tools#web-app-development-tools) for info on how to develop
 
 ### Utah Household and Job Forecast Map
 
@@ -160,12 +187,3 @@ In the map a number of location-based factors are easily selected, prioritized, 
 This map was created as part of the [Weber County Housing Affordability and Access Study](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit), a project funded through the WFRC administered [Transportation and Land Use Connection (TLC) program](https://github.com/utahDEST/Resources/wiki/Utah-Transportation-Data%2C-Tools%2C-and-Products/_edit). We’ll be working to provide similar information in a region-wide map expected later this year.
 
 ([app](https://wfrc.org/weber-housing-map/))
-
-
-
-# General visualization tools
-
-* ArcGIS Web AppBuilder
-* Leaflet
-* Plotly
-* R-Shiny

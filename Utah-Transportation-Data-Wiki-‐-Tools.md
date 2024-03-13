@@ -12,9 +12,13 @@ Contribute some safety tools info to the wiki
 
 ## Sketch tools
 
-### Residential Capacity Tool
+### Wasatch Front Residential Capacity Tool
 
-This tool was developed to help create estimates of build-out capacity along the Wasatch Front. The assumptions that go into this analysis include the following:
+This tool was developed to help create estimates of build-out residential capacity along the Wasatch Front.
+
+The main data source is the parcel-level data used for WFRC/MAG's Real Estate Market Model (REMM), which includes housing types, unit counts, land values, improvement values, etc.
+
+The assumptions that go into this analysis include the following:
 
 * Residential split
 * Commercial split
@@ -25,7 +29,7 @@ This tool was developed to help create estimates of build-out capacity along the
 * Percent open space
 * Redevelopment building age - residential (high and low)
 * Redevelopment building age - commercial (high and low)
-* Redevlopment probability
+* Redevelopment probability
 
 The final output of the tool is a table with the following output:
 

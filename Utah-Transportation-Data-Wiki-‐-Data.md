@@ -47,6 +47,14 @@ Traffic on Utah Highways (Historic AADT)
 * Trip generation forecasts
 * Travel Demand Model Results (Big Query table)
 
+### Utah State K-12 Enrollment Calculation ArcGIS Pro Jupyter Notebook
+
+This notebook contains In preparing data for statewide travel demand models, this notebook using data from the UGRC [Schools & Libraries datasets](https://gis.utah.gov/data/society/schools-libraries/).
+
+**Repo:** https://github.com/WFRCAnalytics/K-12-Enrollment
+
+**Contact:** [Bill Hereth, WFRC](mailto:bhereth@wfrc.org)
+
 ## 3rd Party Data
 
 * [StreetLight](https://insight.streetlightdata.com/)

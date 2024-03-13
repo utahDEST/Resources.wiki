@@ -44,7 +44,7 @@ The Adjust & Review Tool for Traffic Volume and Transit Ridership Forecasts app 
 
 In addition to the science of travel demand modeling, there is an art to it. This app is designed to help planners refine and polish the sometimes rough or quirky results of these models. use this tool to make adjustments to forecasts based on their professional judgment and understanding, considering the context of planned roadway projects, land use changes, and local understanding of travel behavior and patterns.
 
-**Unique features:** Uses html edit boxes to manipulate values in editable ArcGIS Online features that allows user to interact with and update chart and map values.
+**Unique features:** Uses html edit boxes to manipulate values in editable ArcGIS Online features. This allows user to interact with and update chart and map values.
 
 **Web App:** http://wfrc.org/art-of-forecasting
 

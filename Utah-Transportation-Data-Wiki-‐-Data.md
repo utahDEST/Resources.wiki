@@ -66,6 +66,13 @@ The total volume of vehicle traffic of a highway or road for a year divided by 3
 
 [CCS Hourly Volumes](https://drive.google.com/drive/folders/1ZYy-WkICLOp1482vwEbTc5UvLItbWs4y) (1990-Present) – Google Sheet files that contain hourly volumes by lane. Updated annually within 6 weeks after the end each month.
 
+WFRC processes the CCS factors for a statewide dataset of planning factors. These resources include:
+
+* **CCS Factor Processing Repo:** https://github.com/WFRCAnalytics/UDOT-Segment-Factors
+* **Demo Repo:** https://github.com/WFRCAnalytics/Demo-Jupyter-Notebook-with-CCS-Data
+* **Web App**: https://wfrc.org/ccs-factors-map/
+* **Web App Repo:** https://github.com/WFRCAnalytics/UDOT-CCS-Factors-Map
+
 ### Vehicle Miles of Travel (VMT)
 
 Vehicle Miles of Travel (VMT) are a measure of the total amount of miles traveled in a year. This is calculated by taking Annual Average Daily Traffic (AADT) and mile length for a specific section and summing them by all sections being used and reported for. A key point in Daily VMT is that it is the daily average, not yearly. For yearly averages of VMT (Annual VMT), the daily calculation is multiplied by 365.25.

@@ -72,6 +72,20 @@ Vehicle Miles of Travel (VMT) are a measure of the total amount of miles travele
 [Historical VMT Dashboard](https://datastudio.google.com/s/r6teyTHvusA) – Annual VMT matching UDOT’s HPMS submission to FHWA. Data within the dashboard is reported by Year, Functional Class, and Ownership. Updated Annually by August after the previous year has completed.
 [Annual VMT by County (Google Sheet)](https://docs.google.com/spreadsheets/d/1XGWtTkC1h9U1Vfbq5TvFCa4w6fwf4hjSOOdWgtfGgYc/edit?usp=sharing) – Historical VMT and Cumulative Estimated VMT for the current year up to the present Month. Updated Monthly within 6 weeks after the end of each month.
 
+
+
+## Origin-Destination Data
+
+### StreetLight
+
+StreetLight data is from GPS and location information from cell phones and other GPS devices through an agreement with data providers. The service can help analyze traffic over different time periods ranging from days to weeks to months.
+
+In 2020, a group of Utah transportation agencies bought a 2019 set of data that is still available. The data contains Origin-Destination flows by vehicle type for the entire state at the TAZ level.
+
+**Contact:** [Natalia Brown, UDOT](mailto:nataliabrown@utah.gov)
+
+
+
 ## WFRC
 
 * Roadway and transit segments
@@ -84,11 +98,6 @@ Vehicle Miles of Travel (VMT) are a measure of the total amount of miles travele
 * Travel demand model results
 
 **WFRC Data Portal:** https://data.wfrc.org/
-
-## 3rd Party Data
-
-* [StreetLight](https://insight.streetlightdata.com/)
-Consultant access available as needed: contact Natalia Brown, UDOT
 
 # Storing data
 

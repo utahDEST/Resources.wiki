@@ -44,7 +44,7 @@ The Adjust & Review Tool for Traffic Volume and Transit Ridership Forecasts app 
 
 In addition to the science of travel demand modeling, there is an art to it. This app is designed to help planners refine and polish the sometimes rough or quirky results of these models. use this tool to make adjustments to forecasts based on their professional judgment and understanding, considering the context of planned roadway projects, land use changes, and local understanding of travel behavior and patterns.
 
-Unique features: Uses html edit boxes to manipulate values in editable ArcGIS Online features that allows user to interact with and update chart and map values.
+**Unique features:** Uses html edit boxes to manipulate values in editable ArcGIS Online features that allows user to interact with and update chart and map values.
 
 **Web App:** http://wfrc.org/art-of-forecasting
 
@@ -74,7 +74,7 @@ So of course, either we need a very tall storage unit to store all this paper, o
 
 The vizTool is a programmatically-built web app that builds off a config file to fully customize the user experience in interacting with travel demand model data. The vizTool will be integrated with the Wasatch Front v9.1 TDM.
 
-Unique features: Javascript classes that allow modularized development and implementation as controlled through a config.json file.
+**Unique features:** Javascript classes that allow modularized development and implementation as controlled through a config.json file.
 
 **Web App:** https://www.wfrc.org/viztool-beta
 

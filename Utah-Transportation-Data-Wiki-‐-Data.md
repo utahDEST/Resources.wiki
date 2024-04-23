@@ -56,7 +56,7 @@ Contact: [Bert Granberg, WFRC](mailto:bgranberg@wfrc.org)
 
 ## Surveys
 
-### Utah Household Travel Survey (2012, 2024 update underway)
+### Utah Household Travel Survey (2012, 2023)
 
 Access questionnaire, codebook, data explorer: https://unifiedplan.org/household-travel-surveys/
 

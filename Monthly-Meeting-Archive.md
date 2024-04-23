@@ -22,6 +22,8 @@
 
 **2023 Utah Household Travel Survey--Accessing Data and Insights** 
 
+[Household Travel Survey Resources](https://unifiedplan.org/household-travel-surveys/)
+
 [presentation recording](https://drive.google.com/file/d/16LVWwxNDR82ghMVAGWqzr_38rN0_vArR/view)
 
 [jupyter notebook link](https://github.com/WFRCAnalytics/Resources/tree/master/BigQuery/HTS)

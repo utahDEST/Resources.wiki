@@ -28,7 +28,7 @@
 
 ## March
 
-* Navigating Utah's Transportation Data Landscape: Creating a GitHub Wiki for Data, Tools, and Products
+**Navigating Utah's Transportation Data Landscape: Creating a GitHub Wiki for Data, Tools, and Products**
 
 ## February
 

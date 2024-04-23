@@ -56,8 +56,15 @@ Contact: [Bert Granberg, WFRC](mailto:bgranberg@wfrc.org)
 
 ## Surveys
 
-* Utah Household Travel Survey (2012, 2024 update underway)
-* UTA On-Board Travel Survey (2023)
+### Utah Household Travel Survey (2012, 2024 update underway)
+
+Access questionnaire, codebook, data explorer: https://unifiedplan.org/household-travel-surveys/
+
+BigQuery example of accessing data via API: https://github.com/WFRCAnalytics/Resources/tree/master/BigQuery/HTS
+
+uDEST Meeting Archive recording: 
+
+### UTA On-Board Travel Survey (2023)
 
 ## UDOT Traffic Statistics
 

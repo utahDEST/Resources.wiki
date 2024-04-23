@@ -60,7 +60,7 @@ Contact: [Bert Granberg, WFRC](mailto:bgranberg@wfrc.org)
 
 Access questionnaire, codebook, data explorer: https://unifiedplan.org/household-travel-surveys/
 
-BigQuery example of accessing data via API: https://github.com/WFRCAnalytics/Resources/tree/master/BigQuery/HTS
+BigQuery example of accessing data via API in jupyter notebook: https://github.com/WFRCAnalytics/Resources/tree/master/BigQuery/HTS
 
 uDEST Meeting Archive recording: 
 

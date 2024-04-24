@@ -1,7 +1,5 @@
 # Upcoming Presentation Ideas
 
-* Exploring the New _Utah Household Travel Survey_ - Example of a _R-Studio Shiny App_
-
 * Prompt Engineering: Using _ChatGPT_ as Your Data Science Intern
 
 * Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
@@ -21,6 +19,8 @@
 ## April
 
 **2023 Utah Household Travel Survey--Accessing Data and Insights** 
+
+*Bert Granberg, Chris Day, Bill Hereth (WFRC)*
 
 [Household Travel Survey Resources](https://unifiedplan.org/household-travel-surveys/)
 

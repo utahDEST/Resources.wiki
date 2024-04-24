@@ -62,7 +62,7 @@ Access questionnaire, codebook, data explorer: https://unifiedplan.org/household
 
 BigQuery example of accessing data via API in jupyter notebook: https://github.com/WFRCAnalytics/Resources/tree/master/BigQuery/HTS
 
-uDEST Meeting Archive recording: [coming soon]
+uDEST April 2024 Meeting recording: https://drive.google.com/file/d/16LVWwxNDR82ghMVAGWqzr_38rN0_vArR/view
 
 ### UTA On-Board Travel Survey (2023)
 

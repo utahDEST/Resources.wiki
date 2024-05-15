@@ -1,5 +1,9 @@
 # Upcoming Presentation Ideas
 
+* YOLO (You only look once): Machine Learning models to analyze video and images.
+
+* iPUMS: Accessing Time-Series Census Data
+
 * Pointers and Pitfalls: Using _ChatGPT_ as Your Data Science Intern
 
 * Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping

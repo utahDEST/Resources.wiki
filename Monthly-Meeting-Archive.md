@@ -1,6 +1,6 @@
 # Upcoming Presentation Ideas
 
-* Prompt Engineering: Using _ChatGPT_ as Your Data Science Intern
+* Pointer and Pitfalls: Using _ChatGPT_ as Your Data Science Intern
 
 * Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
 

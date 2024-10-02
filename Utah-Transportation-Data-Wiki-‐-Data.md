@@ -106,7 +106,7 @@ Vehicle Miles of Travel (VMT) are a measure of the total amount of miles travele
 
 StreetLight data is from GPS and location information from cell phones and other GPS devices through an agreement with data providers. The service can help analyze traffic over different time periods ranging from days to weeks to months.
 
-StreetLight data is available in two formats, a 
+StreetLight data is available in two formats, a 2019 dataset purchase and data obtained via ad hoc through the insights platform.
 
 #### 2019 Dataset Purchase
 
@@ -154,7 +154,7 @@ In addition to the 2019 data purchase, a license to the Insights platform was av
 
 Though more limited in geographic scope, there was an added ability to query a few additional modes, including bus transit, rail transit, bicycle, and pedestrian.
 
-Toward the end of the contract with , the following queries were automated to generate a data source that could be used further:
+Toward the end of the contract the following queries were automated via StreetLight API to gather data through a range of hundreds of queries that could be compiled and used further:
  - UDOT recreational OD-flows
  - Wasatch Front small district OD-flows: [Wasatch Front Trip Movement Estimates – (Origins & Destination)](https://wfrc.org/small-districts-od-map/)
 

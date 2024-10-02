@@ -136,7 +136,7 @@ Data tables in BigQuery `ut-udot-adap-prod` project include the following:
  - **udot_personal_spring_2019**: Personal vehicle trips averaged over spring of 2019 (March-May)
  - **udot_personal_summer_2019**: Personal vehicle trips averaged over summer of 2019 (June-August)
  - **udot_personal_winter_2019**: Personal vehicle trips averaged over winter of 2019 (January-February, December)
- - **udot_zones_2019**: Zones used in analysis that include TAZ and split. This only includes name and geometry field for polygon shape.
+ - **udot_zones_2019**: Zones used in analysis. This only includes name and geometry field for polygon shape. Should be the same name and geometry as found in *streetlight_taz*.
 
  To link the data tables with the geometry tables use the following key fields
 
@@ -148,11 +148,13 @@ Data tables in BigQuery `ut-udot-adap-prod` project include the following:
 One example of the data can be found in this WFRC app that looks at trips to and from TDM special generators: [Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
 
 
-#### AdHoc Queries through 2021
+#### Ad Hoc Queries through 2021
 
-In addition to the 2019 data purchase, a license to the Insights platform was available to partner agencies through 2023.  Numerous ad hoc queries were run using this platform. The scope of these queries much more limited with only 500 custom zones shared amongst partner agencies being available for analyis.
+In addition to the 2019 data purchase, a license to the Insights platform was available to partner agencies through 2023. Numerous ad hoc queries were run using this platform. The scope of these queries much more limited with only 500 custom zones shared amongst partner agencies being available for analysis.
 
-Queries 
+Though more limited in geographic scope, there was an added ability to query a few additional modes, including bus transit, rail transit, bicycle, and pedestrian.
+
+Toward the end of the contract with , the following queries were automated to generate a data source that could be used further.
  - UDOT recreational OD-flows
  - Wasatch Front small district OD-flows: [Wasatch Front Trip Movement Estimates – (Origins & Destination)](https://wfrc.org/small-districts-od-map/)
 

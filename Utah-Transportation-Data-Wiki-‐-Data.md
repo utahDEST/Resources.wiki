@@ -154,7 +154,7 @@ In addition to the 2019 data purchase, a license to the Insights platform was av
 
 Though more limited in geographic scope, there was an added ability to query a few additional modes, including bus transit, rail transit, bicycle, and pedestrian.
 
-Toward the end of the contract with , the following queries were automated to generate a data source that could be used further.
+Toward the end of the contract with , the following queries were automated to generate a data source that could be used further:
  - UDOT recreational OD-flows
  - Wasatch Front small district OD-flows: [Wasatch Front Trip Movement Estimates – (Origins & Destination)](https://wfrc.org/small-districts-od-map/)
 

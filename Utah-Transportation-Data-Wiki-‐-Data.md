@@ -110,22 +110,17 @@ StreetLight data is from GPS and location information from cell phones and other
 
 In 2020, a group of Utah transportation agencies bought a 2019 set of data that is still available. The data contains Origin-Destination flows by vehicle type for the entire state at the TAZ level.
 
-##### Accessing the data 
+Additionally, some TAZs were further split to obtain more refined data for recreational and education uses. The additional TAZ splits contained in the StreetLight data can be found at this webmap: [StreetLight TAZ 2019 Splits - Trailheads, High Schools, Etc.](https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a)
 
-The data is owned by Utah's partner transportation agencies. Agencies can use and publish data as needed, as long as the original StreetLight data files remain private. The data is housed on BigQuery by UDOT. Contact **[Natalia Brown](mailto:nataliabrown@utah.gov)** at UDOT for access to the data.
-
-##### Documentation:
-
+The following documentation was provided from the data vendor:
 - <a href="https://drive.google.com/file/d/1dWxJSKcOnaeaG3lw2bSZ0vQejlq5VQNZ/view?usp=sharing" target="_blank">README_OD_PERSONAL</a>
  - [README_OD_COMMERCIAL](https://drive.google.com/file/d/1ao12H2HG2MNYz-yRlJ6F1inXqzYKw3Ex/view?usp=sharing)
 
-##### StreetLight TAZ Splits
+One example of the data can be found in this WFRC app that looks at trips to and from TDM special generators: [Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
 
-The additional TAZ splits contained in the StreetLight data can be found at this webmap: [https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a](https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a)
+The data ownership is shared among Utah's partner transportation agencies. Agencies can use and publish data as needed, as long as any original StreetLight data files remain private. The data is housed in BigQuery by UDOT.
 
-##### Apps with 2019 Dataset
-
-[Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
+Contact **[Natalia Brown](mailto:nataliabrown@utah.gov)** at UDOT for access to the data.
 
 #### AdHoc Queries through 2021
 

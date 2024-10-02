@@ -108,6 +108,8 @@ StreetLight data is from GPS and location information from cell phones and other
 
 In 2020, a group of Utah transportation agencies bought a 2019 set of data that is still available. The data contains Origin-Destination flows by vehicle type for the entire state at the TAZ level.
 
+For more information on this dataset, please go to the StreetLight wiki page.
+
 **Contact:** [Natalia Brown, UDOT](mailto:nataliabrown@utah.gov)
 
 

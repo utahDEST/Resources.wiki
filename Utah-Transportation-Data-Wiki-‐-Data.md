@@ -106,24 +106,55 @@ Vehicle Miles of Travel (VMT) are a measure of the total amount of miles travele
 
 StreetLight data is from GPS and location information from cell phones and other GPS devices through an agreement with data providers. The service can help analyze traffic over different time periods ranging from days to weeks to months.
 
+StreetLight data is available in two formats, a 
+
 #### 2019 Dataset Purchase
 
-In 2020, a group of Utah transportation agencies bought a 2019 set of data that is still available. The data contains Origin-Destination flows by vehicle type for the entire state at the TAZ level.
+The data from the 2019 dataset purchase is still available for use by partner agencies. The data contains Origin-Destination flows by vehicle type for the entire state at the Utah Statewide Travel Model (USTM) Transportation Analysis Zone (TAZ) level.
 
 Additionally, some TAZs were further split to obtain more refined data for recreational and education uses. The additional TAZ splits contained in the StreetLight data can be found at this webmap: [StreetLight TAZ 2019 Splits - Trailheads, High Schools, Etc.](https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a)
-
-The following documentation was provided from the data vendor:
-- <a href="https://drive.google.com/file/d/1dWxJSKcOnaeaG3lw2bSZ0vQejlq5VQNZ/view?usp=sharing" target="_blank">README_OD_PERSONAL</a>
- - [README_OD_COMMERCIAL](https://drive.google.com/file/d/1ao12H2HG2MNYz-yRlJ6F1inXqzYKw3Ex/view?usp=sharing)
-
-One example of the data can be found in this WFRC app that looks at trips to and from TDM special generators: [Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
 
 The data ownership is shared among Utah's partner transportation agencies. Agencies can use and publish data as needed, as long as any original StreetLight data files remain private. The data is housed in BigQuery by UDOT.
 
 Contact **[Natalia Brown](mailto:nataliabrown@utah.gov)** at UDOT for access to the data.
 
+The following documentation was provided from the data vendor:
+- <a href="https://drive.google.com/file/d/1dWxJSKcOnaeaG3lw2bSZ0vQejlq5VQNZ/view?usp=sharing" target="_blank">README_OD_PERSONAL</a>
+ - [README_OD_COMMERCIAL](https://drive.google.com/file/d/1ao12H2HG2MNYz-yRlJ6F1inXqzYKw3Ex/view?usp=sharing)
+
+Data tables in BigQuery `ut-udot-adap-prod` project include the following: 
+ - **streetlight_taz**: Transportation Analysis Zones (TAZ) and additional splits for streetlight analysis including all districting and other information included in original shapefile. Includes geometry field for polygon shape.
+ - **udot_commercial_all_year_2019**: Commercial vehicle trips separated by truck weight (medium and heavy) averaged over entire year of 2019
+ - **udot_commercial_fall_2019**:  Commercial vehicle trips separated by truck weight (medium and heavy) averaged over fall of 2019 (September-November)
+ - **udot_commercial_spring_2019**:  Commercial vehicle trips separated by truck weight (medium and heavy) averaged over spring of 2019 (March-May)
+ - **udot_commercial_summer_2019**:  Commercial vehicle trips separated by truck weight (medium and heavy) averaged over summer of 2019 (June-August)
+ - **udot_commercial_winter_2019**:  Commercial vehicle trips separated by truck weight (medium and heavy) for winter of 2019 (January-February, December)
+ - **udot_entries_2019**: pass-through polygons for border locations around the state for entering side of roadway
+ - **udot_exits_2019**: pass-through polygons for border locations around the state for existing side of roadway
+ - **udot_personal_all_year_2019**: Personal vehicle trips averaged over all of 2019
+ - **udot_personal_fall_2019**: Personal vehicle trips averaged over fall of 2019 (September-November)
+ - **udot_personal_spring_2019**: Personal vehicle trips averaged over spring of 2019 (March-May)
+ - **udot_personal_summer_2019**: Personal vehicle trips averaged over summer of 2019 (June-August)
+ - **udot_personal_winter_2019**: Personal vehicle trips averaged over winter of 2019 (January-February, December)
+ - **udot_zones_2019**: Zones used in analysis that include TAZ and split. This only includes name and geometry field for polygon shape.
+
+ To link the data tables with the geometry tables use the following key fields
+
+ - **streetlight_taz**: `SL_COTAZID`
+ - **udot_entries_2019**, **udot_exits_2019**: `name`
+ - **udot_zones_2019**: `zone_name`
+ - **commercial** and **personal** tables: `origin_zone_name` and `destination_zone_name`
+
+One example of the data can be found in this WFRC app that looks at trips to and from TDM special generators: [Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
+
+
 #### AdHoc Queries through 2021
 
+In addition to the 2019 data purchase, a license to the Insights platform was available to partner agencies through 2023.  Numerous ad hoc queries were run using this platform. The scope of these queries much more limited with only 500 custom zones shared amongst partner agencies being available for analyis.
+
+Queries 
+ - UDOT recreational OD-flows
+ - Wasatch Front small district OD-flows: [Wasatch Front Trip Movement Estimates – (Origins & Destination)](https://wfrc.org/small-districts-od-map/)
 
 
 ## WFRC

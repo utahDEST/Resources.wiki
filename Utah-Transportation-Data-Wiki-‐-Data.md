@@ -106,20 +106,29 @@ Vehicle Miles of Travel (VMT) are a measure of the total amount of miles travele
 
 StreetLight data is from GPS and location information from cell phones and other GPS devices through an agreement with data providers. The service can help analyze traffic over different time periods ranging from days to weeks to months.
 
+#### 2019 Dataset Purchase
+
 In 2020, a group of Utah transportation agencies bought a 2019 set of data that is still available. The data contains Origin-Destination flows by vehicle type for the entire state at the TAZ level.
 
-#### Accessing the data 
+##### Accessing the data 
 
 The data is owned by Utah's partner transportation agencies. Agencies can use and publish data as needed, as long as the original StreetLight data files remain private. The data is housed on BigQuery by UDOT. Contact **[Natalia Brown](mailto:nataliabrown@utah.gov)** at UDOT for access to the data.
 
-#### Documentation:
+##### Documentation:
 
 - <a href="https://drive.google.com/file/d/1dWxJSKcOnaeaG3lw2bSZ0vQejlq5VQNZ/view?usp=sharing" target="_blank">README_OD_PERSONAL</a>
  - [README_OD_COMMERCIAL](https://drive.google.com/file/d/1ao12H2HG2MNYz-yRlJ6F1inXqzYKw3Ex/view?usp=sharing)
 
-#### StreetLight TAZ Splits
+##### StreetLight TAZ Splits
 
-The additional TAZ splits contained in the StreetLight data can be found at this webmap: [https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a])https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a)
+The additional TAZ splits contained in the StreetLight data can be found at this webmap: [https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a](https://wfrc.maps.arcgis.com/apps/mapviewer/index.html?webmap=677c18f5b99449b49cf04962d37e313a)
+
+##### Apps with 2019 Dataset
+
+[Origin-Destination Data for Special Generator TAZs - StreetLight Data 2019](https://wfrc.org/special-generators-map/)
+
+#### AdHoc Queries through 2021
+
 
 
 ## WFRC

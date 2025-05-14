@@ -1,4 +1,4 @@
-# Upcoming Presentations (typically second Wednesday of the month)
+# Upcoming Presentations (typically 2nd Wed of the month)
 
 * June 18, 2025: Steffie Sotkin, GIS & Data Analyst, Salt Lake City Transportation Division
 * July 9, 2025: David Bassett and Team, Avenue Consultants

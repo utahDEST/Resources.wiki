@@ -1,15 +1,11 @@
-# Upcoming Presentation Ideas
+# Upcoming Presentations (typically second Wednesday of the month)
 
-* YOLO (You only look once): Machine Learning models to analyze video and images.
-* iPUMS: Accessing Time-Series Census Data
-* Pointers and Pitfalls: Using _ChatGPT_ as Your Data Science Intern
-* Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
-* Unlocking Housing Insights: Developing the _Housing Inventory Explorer_ using _ArcGIS Maps SDK for JavaScript_
-* Effortless Repo Management: Mastering _Git_ with _GitKraken_
-* Site in a Snap: Building an Instant Website with _Jekyll_ and _GitHub Pages_
-* Interactive Documentation Unleashed: Crafting Engaging Content with _Quarto_
-* WFRC's vizTool: Using a Programmatically-Built Web App to visualize WF Model Trends, Spatial Data & More
-
+* June 18, 2025: Steffie Sotkin, GIS & Data Analyst, Salt Lake City Transportation Division
+* July 9, 2025: David Bassett and Team, Avenue Consultants
+* August 13, 2025: Chris Day, Data Scientist at WFRC
+* September 10, 2025
+* October 8, 2025
+* November 12, 2025
 
 # 2025
 

@@ -3,8 +3,8 @@
 * June 18, 2025: **Transportation Data Analysis at Salt Lake City**, Steffie Sotkin, GIS & Data Analyst, Salt Lake City Transportation Division
 * July 9, 2025: **UDOT Speed Management Tool**, David Bassett and Team, Avenue Consultants
 * August 13, 2025: **Using the ipumsr Package to Connect with IPUMS Data**, Chris Day, Data Scientist, WFRC
-* September 10, 2025: **Utah Bikeways Map**, Bert & Josh, WFRC
-* October 8, 2025: **Crafting a Visual Data Style: Lessons from the Express Lanes Prototype**, Katherine Colburn, UDOT
+* September 10, 2025: **Utah Bikeways Map**, Bert Granberg, Analytics Director and Josh Reynolds, Data Scientist, WFRC
+* October 8, 2025: **Crafting a Visual Data Style: Lessons from the Express Lanes Prototype**, Katherine Colburn, Assistant Freeway Operations Engineer, UDOT
 * November 12, 2025
 
 # 2025

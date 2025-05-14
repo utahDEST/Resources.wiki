@@ -1,22 +1,29 @@
 # Upcoming Presentation Ideas
 
 * YOLO (You only look once): Machine Learning models to analyze video and images.
-
 * iPUMS: Accessing Time-Series Census Data
-
 * Pointers and Pitfalls: Using _ChatGPT_ as Your Data Science Intern
-
 * Map Magic: Crafting Your First _ArcGIS Maps SDK for JavaScript_ Site for Interactive Mapping
-
 * Unlocking Housing Insights: Developing the _Housing Inventory Explorer_ using _ArcGIS Maps SDK for JavaScript_
-
 * Effortless Repo Management: Mastering _Git_ with _GitKraken_
-
 * Site in a Snap: Building an Instant Website with _Jekyll_ and _GitHub Pages_
-
 * Interactive Documentation Unleashed: Crafting Engaging Content with _Quarto_
-
 * WFRC's vizTool: Using a Programmatically-Built Web App to visualize WF Model Trends, Spatial Data & More
+
+
+# 2025
+
+## May
+
+uDEST Py-Shiny Presentation: https://docs.google.com/presentation/d/1Jtm-sj2mRF6Vm5okbH4hVjB5EP_h7ykCSvnJUR8Y8Wc
+
+*Bill Hereth (WFRC)*
+
+## January
+
+Object Detection for Transportation: https://docs.google.com/presentation/d/1sxsc-5iHEmkLUqIonsic2R19ARYnes_1DtGFxWY6h9k
+
+*Sean Berry (UDOT)*
 
 # 2024
 

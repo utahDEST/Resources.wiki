@@ -176,3 +176,7 @@ Toward the end of the contract the following queries were automated via StreetLi
 
 * Google BigQuery
 * SQL Databases
+
+# Other Data Resources
+- [IPUMs](https://www.ipums.org/) - Convenient place to access census data and related spatial files
+
